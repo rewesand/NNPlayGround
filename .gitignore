@@ -1,0 +1,32 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Local application state
+settings/
+projects/*
+!projects/.gitkeep
+
+# Test, build, and coverage output
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+build/
+dist/
+*.coverage
+
+# OS-specific files
+Thumbs.db
+.DS_Store
