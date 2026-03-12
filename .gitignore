@@ -14,9 +14,11 @@ env/
 .vscode/
 
 # Local application state
-settings/
+settings/*
+!settings/settings.ini
 projects/*
-!projects/.gitkeep
+!projects/undefined.nnpg
+!projects/pr1.nnpg
 
 # Test, build, and coverage output
 .pytest_cache/

@@ -63,7 +63,7 @@ class MainWindow(QMainWindow):
 
     window_name = "NNPlayGround"
 
-    settings_filename = 'window_settings.ini'
+    settings_filename = 'settings.ini'
 
     project: Project
 
@@ -295,3 +295,4 @@ class WindowHeader(QMenuBar):
 
     def menuBar(self):
         return self._menu_bar
+
